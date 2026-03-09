@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ef4444"/>
+      <stop offset="1" stop-color="#fb7185"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#g)"/>
+  <path d="M172 320c0 44 38 72 84 72s84-28 84-72H172z" fill="#0b1220" opacity="0.85"/>
+  <path d="M196 292h120c0-34-27-62-60-62s-60 28-60 62z" fill="#0b1220" opacity="0.75"/>
+  <path d="M256 128c-22 18-10 34 6 50 16 16 26 34-6 54" fill="none" stroke="#0b1220" stroke-width="18" stroke-linecap="round" opacity="0.85"/>
+  <text x="50%" y="88%" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="44" fill="#0b1220" opacity="0.9">Java</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#0f002c"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111827"/>
+      <stop offset="1" stop-color="#1f2937"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" rx="48" fill="url(#bg)"/>
+  <rect x="80" y="90" width="1040" height="620" rx="40" fill="url(#card)" stroke="#fbbf24" stroke-opacity="0.35"/>
+  <g opacity="0.9" fill="#0b1220">
+    <rect x="140" y="300" width="920" height="60" rx="20" opacity="0.55"/>
+    <rect x="140" y="390" width="720" height="60" rx="20" opacity="0.45"/>
+    <rect x="140" y="480" width="820" height="60" rx="20" opacity="0.35"/>
+  </g>
+  <g fill="none" stroke="#fbbf24" stroke-width="16" stroke-linecap="round" opacity="0.85">
+    <path d="M480 255l-70 45 70 45"/>
+    <path d="M720 255l70 45-70 45"/>
+    <path d="M560 350l80-190"/>
+  </g>
+  <text x="120" y="190" font-family="Segoe UI, Arial, sans-serif" font-size="56" font-weight="700" fill="#eae5ec">CodeZen</text>
+  <text x="120" y="245" font-family="Segoe UI, Arial, sans-serif" font-size="28" fill="#adacac">HTML • CSS • JavaScript • MySQL</text>
+  <text x="120" y="670" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#fbbf24">Project Preview Placeholder</text>
+</svg>

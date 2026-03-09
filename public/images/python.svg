@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2563eb"/>
+      <stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#g)"/>
+  <path d="M156 188c0-36 29-64 64-64h72c35 0 64 28 64 64v44H220c-35 0-64 28-64 64v20h-0z" fill="#0b1220" opacity="0.88"/>
+  <path d="M356 324c0 36-29 64-64 64h-72c-35 0-64-28-64-64v-44h136c35 0 64-28 64-64v-20h0z" fill="#0b1220" opacity="0.78"/>
+  <circle cx="232" cy="160" r="10" fill="#60a5fa"/>
+  <circle cx="280" cy="352" r="10" fill="#60a5fa"/>
+  <text x="50%" y="88%" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="44" fill="#0b1220" opacity="0.9">Python</text>
+</svg>

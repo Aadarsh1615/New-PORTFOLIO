@@ -1,0 +1,83 @@
+/* ── Education Section ── */
+.education-section {
+  position: relative;
+  z-index: 1;
+  padding: 120px 0;
+  margin: auto;
+}
+
+.education-container h2 {
+  font-size: 70px;
+  font-weight: 500;
+  margin: 0 0 50px;
+  text-align: left;
+}
+
+.education-container h2 > span {
+  color: var(--accentColor);
+}
+
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.education-card {
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(8px);
+  border-radius: 22px;
+  padding: 22px 22px;
+}
+
+.education-card-top {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.education-card h4 {
+  font-size: 22px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.education-score {
+  font-size: 14px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  opacity: 0.8;
+}
+
+.education-card h5 {
+  font-size: 16px;
+  font-weight: 400;
+  margin: 14px 0 6px;
+  color: var(--accentColor);
+}
+
+.education-card p {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 300;
+  color: #adacac;
+  line-height: 1.6;
+}
+
+@media only screen and (max-width: 1400px) {
+  .education-container h2 {
+    font-size: 50px;
+  }
+}
+
+@media only screen and (max-width: 900px) {
+  .education-grid {
+    grid-template-columns: 1fr;
+  }
+  .education-container h2 {
+    text-align: center;
+  }
+}
+
